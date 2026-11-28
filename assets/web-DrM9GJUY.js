@@ -1,0 +1,1 @@
+import{u as e}from"./index-BHdxcv3D.js";var t=class extends e{async isMuted(){throw Error(`Method not implemented.`)}async getPluginVersion(){return{version:`web`}}};export{t as MuteWeb};
