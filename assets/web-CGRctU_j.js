@@ -1,0 +1,1 @@
+import{u as e}from"./index-CdUznezq.js";var t=class extends e{async requestReview(){console.warn(`In-App Review is not available on web`)}async getPluginVersion(){return{version:`web`}}};export{t as CapgoInAppReviewWeb};
